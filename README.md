@@ -1,4 +1,4 @@
-# MDS 631 - Unit 7 Project: Dental Clinic Cost Prediction API
+# Dental Clinic Cost Prediction API
 
 This repository contains the machine learning model training pipeline, REST API deployment script, 
 and project documentation for predicting total dental clinic treatment bills based on patient age and treatment type.
